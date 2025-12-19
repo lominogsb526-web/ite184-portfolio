@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio | ITE 184</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a1a2e;
+            --accent: #4361ee;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            line-height: 1.7; 
+            margin: 0; 
+            background: var(--bg); 
+            color: var(--text-main); 
+        }
+
+        /* --- Header & Navigation --- */
+        header { 
+            background: var(--primary); 
+            color: white; 
+            padding: 4rem 1rem; 
+            text-align: center;
+            background-image: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        }
+
+        header h1 { margin: 0; font-size: 2.5rem; letter-spacing: -1px; }
+        header p { opacity: 0.8; font-weight: 300; margin-top: 10px; }
+
+        nav { 
+            background: rgba(255, 255, 255, 0.8); 
+            backdrop-filter: blur(10px);
+            padding: 1rem; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); 
+            text-align: center; 
+        }
+
+        nav a { 
+            margin: 0 15px; 
+            text-decoration: none; 
+            color: var(--text-main); 
+            font-weight: 600; 
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        nav a:hover { color: var(--accent); }
+
+        /* --- Layout Container --- */
+        .container { 
+            max-width: 1000px; 
+            margin: 40px auto; 
+            padding: 0 20px; 
+        }
+
+        section { 
+            background: var(--card-bg);
+            padding: 40px; 
+            margin-bottom: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.04);
+            transition: var(--transition);
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0,0,0,0.06);
+        }
+
+        h2 { 
+            color: var(--primary); 
+            font-size: 1.75rem;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            width: 4px;
+            height: 24px;
+            background: var(--accent);
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        /* --- Components --- */
+        .grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 30px; 
+            margin-top: 20px;
+        }
+
+        .btn { 
+            display: inline-block; 
+            padding: 12px 24px; 
+            background: var(--accent); 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 8px; 
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover { 
+            background: #3651d1; 
+            box-shadow: 0 4px 12px rgba(67, 97, 238, 0.3);
+        }
+
+        .screenshot-placeholder {
+            background: #f1f5f9; 
+            height: 180px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            border: 2px dashed #cbd5e1;
+            border-radius: 12px;
+            color: var(--text-muted);
+            margin-bottom: 15px;
+        }
+
+        .scenario-box {
+            background: #f8fafc; 
+            padding: 25px; 
+            border-radius: 12px;
+            border-left: 4px solid var(--accent);
+        }
+
+        footer { 
+            text-align: center; 
+            padding: 60px 20px; 
+            font-size: 0.9rem; 
+            color: var(--text-muted); 
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            nav a { margin: 0 8px; font-size: 0.8rem; }
+            section { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>[Your Full Name]</h1>
+    <p>IT Professional | ITE 184 Final Requirement</p>
+</header>
+
+<nav>
+    <a href="#resume">Resume</a>
+    <a href="#ethics">Ethics</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#research">Research</a>
+    <a href="#reflection">Reflection</a>
+</nav>
+
+<div class="container">
+    <section id="resume">
+        <h2>Professional Profile</h2>
+        <div class="grid">
+            <div>
+                <h3>Professional Resume</h3>
+                <p style="color: var(--text-muted);">Entry-level IT Specialist. Specializing in high-availability networking, Java backend development, and modern Web technologies.</p>
+                <a href="resume.pdf" class="btn">Download Resume (PDF)</a>
+            </div>
+            <div>
+                <h3>LinkedIn Snapshot</h3>
+                <div class="screenshot-placeholder">
+                    <span>[Replace with LinkedIn Screenshot]</span>
+                </div>
+                <a href="https://linkedin.com/in/yourprofile" class="btn" style="background: #0077b5;">Visit LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="ethics">
+        <h2>Personal Code of Ethics</h2>
+        <p><em>(300-500 words)</em></p>
+        <p>As an IT professional, I commit to the highest standards of integrity. My core values include privacy, transparency, and the responsible use of technology. I believe that digital stewardship is a fundamental pillar of modern society...</p>
+    </section>
+
+    <section id="roadmap">
+        <h2>Career Roadmap</h2>
+        <p>My goal is to transition from a <strong>Junior Developer</strong> to a <strong>Senior Systems Architect</strong> within 5 years. This path involves mastering cloud-native architectures and leading cross-functional teams.</p>
+    </section>
+
+    <section id="research">
+        <h2>Standards & Certifications</h2>
+        <p>My research into IT standards highlights the importance of rigorous certification. I am currently pursuing the following paths to validate my technical expertise:</p>
+        <ul style="color: var(--text-muted);">
+            <li>CompTIA Security+ (In progress)</li>
+            <li>AWS Certified Cloud Practitioner</li>
+        </ul>
+    </section>
+
+    <section id="scenario">
+        <h2>Ethical Scenario Response</h2>
+        <div class="scenario-box">
+            <p><strong>Subject:</strong> Response to Workplace Ethical Concern</p>
+            <p>Dear Management, regarding the hypothetical conflict described in the prompt, my response is based on the IEEE Code of Ethics and the principle of public safety...</p>
+        </div>
+    </section>
+
+    <section id="reflection">
+        <h2>Final Reflection</h2>
+        <p><em>(500-700 words)</em></p>
+        <p>Over the course of ITE 184, I have developed a deeper understanding of the ethical weight carried by those in the technology sector. This portfolio represents not just my skills, but my philosophy as a builder in the digital age...</p>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2025 | Submitted for ITE 184 Final Requirement</p>
+</footer>
+
+</body>
+</html>
